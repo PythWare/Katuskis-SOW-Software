@@ -8,7 +8,7 @@ Katsuki's SOW Software uses the same concept as my Awano's Easy Life Tools and K
 
 # Katsuki's VisualWorks, a VFX editor
 
-Katsuki's VisualWorks is an upcoming VFX editor for Shadow of War. You can mod existing fxp files or create entirely new ones.
+Katsuki's VisualWorks is an upcoming VFX editor for Shadow of War. You can mod existing fxp files or create entirely new ones. It's a work in progress but currently it can render the actual visual effects from the game, animate them, etc.
 
 <img width="1913" height="1072" alt="visual1" src="https://github.com/user-attachments/assets/926b2aed-a3db-4d63-9997-e2cc48553fb0" />
 
